@@ -1,0 +1,36 @@
+{
+  "name": "linkpilot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "智枢 — AI 项目集成系统，React 前端 + DeepAgents Agent",
+  "scripts": {
+    "dev": "concurrently -k -n WEB,AGENT -c cyan,green \"vite --host 0.0.0.0\" \"node --watch server/index.mjs\"",
+    "dev:web": "vite --host 0.0.0.0",
+    "dev:agent": "node --watch server/index.mjs",
+    "build": "vite build",
+    "start": "node server/index.mjs",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.5.0",
+    "@langchain/langgraph": "^1.6.1",
+    "@langchain/langgraph-checkpoint": "^1.2.0",
+    "@langchain/langgraph-sdk": "^1.9.23",
+    "@langchain/openai": "^1.8.5",
+    "deepagents": "^1.17.0",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "langchain": "^1.6.4",
+    "langsmith": "^0.13.1",
+    "lucide-react": "^1.77.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.0",
+    "concurrently": "^9.2.1",
+    "vite": "^8.3.8"
+  }
+}
